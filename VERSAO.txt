@@ -1,2 +1,2 @@
-Versão 0.9.67
-Feita a partir de https://github.com/sakura-corp/sakura-system-ace/commit/ee9a5d8782f0e24ac539afd4461ff34287b2beb2
+Versão 0.9.68
+Feita a partir de https://github.com/sakura-corp/sakura-system-ace/commit/e9785c33fb699a1d5d0b68b93d01b3cbc0c3522a
